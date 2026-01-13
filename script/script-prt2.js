@@ -1,6 +1,6 @@
-// ====================================================
+
 // ESCUDOS — SCRIPT SECUNDARIO
-// ====================================================
+
 
 let shields = [];
 
@@ -23,7 +23,7 @@ function createShields() {
         for (let row = 0; row < shieldHeight / blockSize; row++) {
             for (let col = 0; col < shieldWidth / blockSize; col++) {
 
-                // Hueco central típico de Space Invaders
+                // Hueco central 
                 if (row > 4 && row < 7 && col > 6 && col < 14) continue;
 
                 shields.push({

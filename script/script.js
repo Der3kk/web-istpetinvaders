@@ -1,6 +1,6 @@
-// ====================================================
+
 // VARIABLES
-// ====================================================
+
 let alienBullets = [];
 let playerBullets = [];
 
@@ -23,9 +23,9 @@ let bossBullets = [];
 let bossActive = false;
 
 
-// ====================================================
+
 // SPRITES ALIEN
-// ====================================================
+
 const alienFrame1 = [
     "..###..###..",
     ".#..#####..#",
@@ -47,24 +47,23 @@ const alienFrame2 = [
 ];
 
 
-// ====================================================
+
 // CANVAS
-// ====================================================
+
 const canvas = document.getElementById("gameCanvas");
 const ctx = canvas.getContext("2d");
 
 
-// ====================================================
 // CONTROLES
-// ====================================================
+
 const keys = {};
 document.addEventListener("keydown", (e) => keys[e.key] = true);
 document.addEventListener("keyup", (e) => keys[e.key] = false);
 
 
-// ====================================================
+
 // JUGADOR
-// ====================================================
+
 const player = {
     x: 380,
     y: 520,
@@ -140,9 +139,9 @@ function drawPlayerBullets() {
 }
 
 
-// ====================================================
+
 // ALIENS
-// ====================================================
+
 let aliens = [];
 
 function createAliens() {
@@ -191,9 +190,9 @@ function drawAliens() {
 }
 
 
-// ====================================================
+
 // DISPARO DE ALIENS
-// ====================================================
+
 function alienShoot() {
     const shooters = aliens.filter(a => a.alive);
     if (shooters.length === 0) return;
@@ -215,9 +214,9 @@ function drawAlienBullets() {
 }
 
 
-// ====================================================
+
 // JEFE FINAL COMPLETO
-// ====================================================
+
 function spawnBoss() {
     boss = {
         x: 300,
@@ -267,9 +266,9 @@ function drawBossBullets() {
 }
 
 
-// ====================================================
+
 // JEFE — MOVIMIENTO Y ATAQUES
-// ====================================================
+
 function updateBossMovement() {
     if (!bossActive) return;
 
@@ -288,9 +287,9 @@ function updateBossMovement() {
 }
 
 
-// ====================================================
+
 // UPDATE
-// ====================================================
+
 function update() {
     if (!gameRunning) return;
 
@@ -394,9 +393,9 @@ shields.forEach(s => {
 }
 
 
-// ====================================================
+
 // LOOP
-// ====================================================
+
 function loop() {
     ctx.clearRect(0, 0, canvas.width, canvas.height);
 
@@ -491,9 +490,9 @@ if (!bossActive && aliens.filter(a => !a.mini).every(a => !a.alive)) {
 loop();
 
 
-// ====================================================
+
 // INPUT
-// ====================================================
+
 document.addEventListener("keydown", (e) => {
     if (e.key === "Enter" || e.key === "NumpadEnter") {
         if (!gameRunning || gameOver) initGame();
@@ -505,9 +504,9 @@ document.addEventListener("keydown", (e) => {
 });
 
 
-// ====================================================
+
 // INIT GAME
-// ====================================================
+
 function initGame() {
     gameRunning = true;
     gameOver = false;
@@ -535,9 +534,9 @@ function initGame() {
 }
 
 
-// ====================================================
+
 // GAME OVER
-// ====================================================
+
 function triggerGameOver() {
     if (gameOver) return; 
     gameRunning = false;
@@ -557,9 +556,9 @@ function triggerGameOver() {
 }
 
 
-// ====================================================
+
 // VICTORIA
-// ====================================================
+
 function triggerVictory() {
     if (gameOver) return; 
     gameRunning = false;
