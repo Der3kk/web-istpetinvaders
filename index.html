@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Invaders Pro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <div class="ui-layer">
+            <div class="score-board">SCORE: <span id="score">0</span></div>
+            
+            <div id="overlay" class="overlay">
+                <h1 id="overlay-title">SPACE SHOOTER</h1>
+                <p id="overlay-message">Presiona ENTER para iniciar</p>
+            </div>
+        </div>
+         <!-- Logo -->
+        <div class="side-logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP9XEEDJ3E_NK8yFxHYSbwRVkRW3rJFnfHTA&s" alt="logo">
+        </div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+    <!-- Tabla de puntos -->
+<div class="score-tabla-container">
+    <h3>Historial</h3>
+    <table id="score-tabla">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Puntos</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
+    <script src="script\script.js"></script>
+<script src="script\script-prt2.js"></script>
+
+</body>
+</html>
